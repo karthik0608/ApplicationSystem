@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <PackageId>Application.PluginContracts.Authentication</PackageId>
+        <Authors>Karthik</Authors>
+        <Company>R.K</Company>
+        <Description>Authentication for gRPC Plugin Architecture</Description>
+        <!-- Drop all packages into local feed -->
+        <PackageOutputPath>$(SolutionDir)nuget</PackageOutputPath>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="MinVer" Version="6.0.0" PrivateAssets="all" />
+        <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.14.0" />
+        <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.14.0" />
+        <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.14.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Content Include="tokensetting.json" PackagePath="contentFiles\any\any\tokensetting.json" CopyToOutputDirectory="Always" />
+    </ItemGroup>
+    
+</Project>

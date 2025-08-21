@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <Version>1.0.0</Version>
+        <PackageId>Application.PluginContracts.Shared</PackageId>
+        <Authors>Karthik</Authors>
+        <Company>R.K</Company>
+        <Description>Contracts for gRPC Plugin Architecture</Description>
+        <!-- Drop all packages into local feed -->
+        <PackageOutputPath>$(SolutionDir)nuget</PackageOutputPath>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="protobuf-net.Grpc" Version="1.2.2" />
+      <!--<PackageReference Include="Application.PluginContracts.Authentication" Version="1.*" />-->
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Application.PluginServer.Authentication\Application.PluginServer.Authentication.csproj" />
+    </ItemGroup>
+
+</Project>

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Protobuf.Grpc.AspNetCore" Version="1.0.170" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Plugins\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Application.PluginServer.Services\Application.PluginServer.Services.csproj" />
+      <ProjectReference Include="..\Application.PluginServer.Shared\Application.PluginServer.Shared.csproj" />
+    </ItemGroup>
+
+</Project>

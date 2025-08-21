@@ -1,0 +1,8 @@
+{
+  "TokenSettings": {
+    "Issuer": "my-issuer",
+    "Audience": "my-audience",
+    "SecretKey": "my-very-strong-secret-key",
+    "ClockSkewSeconds": 30
+  }
+}

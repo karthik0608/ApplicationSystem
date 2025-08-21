@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <Version>1.0.0</Version>
+        <PackageId>Application.PluginContracts.Service</PackageId>
+        <Authors>Karthik</Authors>
+        <Company>R.K</Company>
+        <Description>Services for gRPC Plugin Architecture</Description>
+        <!-- Drop all packages into local feed -->
+        <PackageOutputPath>$(SolutionDir)nuget</PackageOutputPath>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Application.PluginServer.Authentication\Application.PluginServer.Authentication.csproj" />
+      <ProjectReference Include="..\Application.PluginServer.Shared\Application.PluginServer.Shared.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.0" />
+    </ItemGroup>
+
+</Project>

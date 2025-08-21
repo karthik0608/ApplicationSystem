@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json.schemastore.org/template", 
+  "author": "Karthik", 
+  "classifications": [ "Plugin", "gRPC", "Security" ],
+  "identity": "Application.Grpc.Plugin",
+  "name": "Grpc Plugin API",
+  "shortName": "GrpcPluginApi",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "GrpcPluginApi",
+  "preferNameDirectory": true
+}
